@@ -1,0 +1,1818 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vida Sagrada Events — Ancestral Medicines & Amazonian Teachings</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500&family=Quicksand:wght@300;400;500;600;700&family=Amatic+SC:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  --sand: #E8DCC8;
+  --sand-light: #F3EDE0;
+  --sand-dark: #D4C5A9;
+  --sage: #7A8B6F;
+  --sage-deep: #4A5E3C;
+  --sage-light: #A8B89E;
+  --terracotta: #C4754B;
+  --terracotta-light: #D4956B;
+  --terracotta-dark: #A45A32;
+  --cream: #FAF6F0;
+  --dusty-rose: #C9A9A6;
+  --forest: #2C3E28;
+  --forest-deep: #1A2B16;
+  --charcoal: #3A3530;
+  --warm-white: #FFFDF8;
+  --gold: #C4A44A;
+  --gold-light: #D4BC6A;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+html {
+  scroll-behavior: smooth;
+  scrollbar-width: thin;
+  scrollbar-color: var(--sage) var(--sand-light);
+}
+
+body {
+  font-family: 'Quicksand', sans-serif;
+  color: var(--charcoal);
+  background: var(--cream);
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ═══════════════════════════════════════════
+   TRIBAL PATTERN SVG DEFINITIONS
+   ═══════════════════════════════════════════ */
+
+.svg-defs { position: absolute; width: 0; height: 0; }
+
+/* ═══════════════════════════════════════════
+   NAVIGATION
+   ═══════════════════════════════════════════ */
+
+nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+  padding: 1rem 3rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  transition: all 0.5s cubic-bezier(0.22, 1, 0.36, 1);
+  background: transparent;
+}
+
+nav.scrolled {
+  background: rgba(248, 243, 234, 0.92);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  padding: 0.6rem 3rem;
+  box-shadow: 0 2px 30px rgba(42, 35, 28, 0.08);
+}
+
+.nav-logo {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  text-decoration: none;
+  color: var(--warm-white);
+  transition: color 0.4s;
+}
+
+nav.scrolled .nav-logo { color: var(--forest-deep); }
+
+.nav-logo-icon {
+  width: 48px;
+  height: 48px;
+  transition: transform 0.4s;
+}
+
+.nav-logo:hover .nav-logo-icon { transform: rotate(-5deg) scale(1.05); }
+
+.nav-logo-text {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.5rem;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 2.5rem;
+  list-style: none;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: var(--warm-white);
+  font-size: 0.85rem;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  position: relative;
+  padding: 0.3rem 0;
+  transition: color 0.4s;
+}
+
+nav.scrolled .nav-links a { color: var(--charcoal); }
+
+.nav-links a::after {
+  content: '';
+  position: absolute;
+  bottom: -2px;
+  left: 0;
+  width: 0;
+  height: 1.5px;
+  background: var(--terracotta);
+  transition: width 0.4s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.nav-links a:hover::after { width: 100%; }
+
+.nav-social {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+}
+
+.nav-social a {
+  color: var(--warm-white);
+  transition: all 0.3s;
+  display: flex;
+  align-items: center;
+}
+
+nav.scrolled .nav-social a { color: var(--charcoal); }
+.nav-social a:hover { color: var(--terracotta); transform: translateY(-2px); }
+
+.nav-social svg { width: 20px; height: 20px; }
+
+/* Mobile nav */
+.nav-toggle {
+  display: none;
+  flex-direction: column;
+  gap: 5px;
+  cursor: pointer;
+  z-index: 1001;
+}
+
+.nav-toggle span {
+  width: 28px;
+  height: 2px;
+  background: var(--warm-white);
+  transition: all 0.3s;
+}
+
+nav.scrolled .nav-toggle span { background: var(--charcoal); }
+
+/* ═══════════════════════════════════════════
+   FLECHA (ARROW) DECORATIVE ELEMENTS
+   ═══════════════════════════════════════════ */
+
+.flecha-divider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  padding: 2rem 0;
+}
+
+.flecha-divider .line {
+  width: 80px;
+  height: 1px;
+  background: var(--sage);
+  opacity: 0.5;
+}
+
+.flecha-divider svg {
+  width: 40px;
+  height: 40px;
+  color: var(--terracotta);
+}
+
+/* ═══════════════════════════════════════════
+   HERO SECTION
+   ═══════════════════════════════════════════ */
+
+#home {
+  position: relative;
+  height: 100vh;
+  min-height: 700px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.hero-bg {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(180deg, rgba(26, 43, 22, 0.3) 0%, rgba(26, 43, 22, 0.5) 50%, rgba(26, 43, 22, 0.7) 100%),
+    url('https://images.unsplash.com/photo-1536147116438-62679a5e01f2?w=1920&q=80') center/cover;
+  transform: scale(1.05);
+  animation: heroZoom 20s ease-in-out infinite alternate;
+}
+
+@keyframes heroZoom {
+  0% { transform: scale(1.05); }
+  100% { transform: scale(1.15); }
+}
+
+.hero-overlay-pattern {
+  position: absolute;
+  inset: 0;
+  background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M30 5 L35 15 L30 12 L25 15 Z' fill='none' stroke='%23ffffff' stroke-width='0.3' opacity='0.08'/%3E%3Cpath d='M30 45 L35 55 L30 52 L25 55 Z' fill='none' stroke='%23ffffff' stroke-width='0.3' opacity='0.08'/%3E%3C/svg%3E");
+  pointer-events: none;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  color: var(--warm-white);
+  padding: 0 2rem;
+  max-width: 900px;
+}
+
+.hero-subtitle {
+  font-family: 'Quicksand', sans-serif;
+  font-size: 0.85rem;
+  font-weight: 500;
+  letter-spacing: 0.35em;
+  text-transform: uppercase;
+  color: var(--gold-light);
+  margin-bottom: 2rem;
+  opacity: 0;
+  animation: fadeUp 1s 0.3s forwards;
+}
+
+.hero-title {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(2.5rem, 5.5vw, 4.5rem);
+  font-weight: 300;
+  line-height: 1.2;
+  letter-spacing: 0.02em;
+  margin-bottom: 2rem;
+  opacity: 0;
+  animation: fadeUp 1s 0.6s forwards;
+}
+
+.hero-title em {
+  font-style: italic;
+  color: var(--gold-light);
+}
+
+.hero-flecha {
+  opacity: 0;
+  animation: fadeUp 1s 0.9s forwards;
+  margin-bottom: 2.5rem;
+}
+
+.hero-flecha svg {
+  width: 60px;
+  height: 60px;
+  color: var(--terracotta-light);
+  filter: drop-shadow(0 2px 8px rgba(0,0,0,0.3));
+}
+
+.hero-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.8rem;
+  padding: 1rem 2.5rem;
+  border: 1.5px solid rgba(255,255,255,0.4);
+  color: var(--warm-white);
+  text-decoration: none;
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  transition: all 0.4s;
+  opacity: 0;
+  animation: fadeUp 1s 1.2s forwards;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero-cta::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: var(--terracotta);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.5s cubic-bezier(0.22, 1, 0.36, 1);
+  z-index: -1;
+}
+
+.hero-cta:hover::before { transform: scaleX(1); }
+.hero-cta:hover { border-color: var(--terracotta); }
+
+.hero-scroll-indicator {
+  position: absolute;
+  bottom: 3rem;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.8rem;
+  color: var(--warm-white);
+  opacity: 0;
+  animation: fadeUp 1s 1.5s forwards;
+}
+
+.hero-scroll-indicator span {
+  font-size: 0.65rem;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  font-weight: 500;
+}
+
+.scroll-arrow {
+  width: 1px;
+  height: 40px;
+  background: linear-gradient(to bottom, rgba(255,255,255,0.6), transparent);
+  position: relative;
+}
+
+.scroll-arrow::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -3px;
+  width: 7px;
+  height: 7px;
+  border-right: 1px solid var(--warm-white);
+  border-bottom: 1px solid var(--warm-white);
+  transform: rotate(45deg);
+  animation: scrollBounce 2s infinite;
+}
+
+@keyframes scrollBounce {
+  0%, 100% { top: 0; opacity: 1; }
+  50% { top: 20px; opacity: 0.3; }
+}
+
+/* ═══════════════════════════════════════════
+   INTRO / PHILOSOPHY SECTION
+   ═══════════════════════════════════════════ */
+
+.intro-section {
+  padding: 5rem 3rem;
+  background: var(--cream);
+  position: relative;
+  overflow: hidden;
+}
+
+.intro-section::before {
+  content: '';
+  position: absolute;
+  top: -100px;
+  right: -100px;
+  width: 500px;
+  height: 500px;
+  background: url("data:image/svg+xml,%3Csvg viewBox='0 0 400 400' xmlns='http://www.w3.org/2000/svg'%3E%3Ccircle cx='200' cy='200' r='150' fill='none' stroke='%237A8B6F' stroke-width='0.5' opacity='0.15'/%3E%3Ccircle cx='200' cy='200' r='120' fill='none' stroke='%237A8B6F' stroke-width='0.5' opacity='0.1'/%3E%3Ccircle cx='200' cy='200' r='90' fill='none' stroke='%237A8B6F' stroke-width='0.5' opacity='0.08'/%3E%3Cpath d='M200 50 L210 80 L200 70 L190 80 Z' fill='%23C4754B' opacity='0.15'/%3E%3Cpath d='M200 350 L210 320 L200 330 L190 320 Z' fill='%23C4754B' opacity='0.15'/%3E%3Cpath d='M50 200 L80 210 L70 200 L80 190 Z' fill='%23C4754B' opacity='0.15'/%3E%3Cpath d='M350 200 L320 210 L330 200 L320 190 Z' fill='%23C4754B' opacity='0.15'/%3E%3C/svg%3E") no-repeat center/contain;
+  pointer-events: none;
+}
+
+.intro-inner {
+  max-width: 800px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.intro-eyebrow {
+  font-family: 'Amatic SC', cursive;
+  font-size: 1.8rem;
+  color: var(--terracotta);
+  margin-bottom: 1.5rem;
+  letter-spacing: 0.15em;
+}
+
+.intro-heading {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(2rem, 4vw, 3.2rem);
+  font-weight: 300;
+  line-height: 1.4;
+  color: var(--forest-deep);
+  margin-bottom: 2rem;
+}
+
+.intro-text {
+  font-size: 1.05rem;
+  line-height: 1.9;
+  color: var(--charcoal);
+  opacity: 0.8;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+/* ═══════════════════════════════════════════
+   TRIBAL PATTERN BAND
+   ═══════════════════════════════════════════ */
+
+.tribal-band {
+  height: 60px;
+  background: var(--forest-deep);
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.tribal-band-inner {
+  display: flex;
+  align-items: center;
+  gap: 0;
+  animation: tribalScroll 30s linear infinite;
+  white-space: nowrap;
+}
+
+@keyframes tribalScroll {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+.tribal-band svg {
+  width: 60px;
+  height: 40px;
+  color: var(--terracotta);
+  opacity: 0.6;
+  flex-shrink: 0;
+}
+
+/* ═══════════════════════════════════════════
+   SERVICES SECTION
+   ═══════════════════════════════════════════ */
+
+#services {
+  padding: 5rem 3rem;
+  background: var(--sand-light);
+  position: relative;
+}
+
+#services::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 80px;
+  background: linear-gradient(to bottom, var(--cream), var(--sand-light));
+  pointer-events: none;
+  z-index: 0;
+}
+
+.section-header {
+  text-align: center;
+  margin-bottom: 5rem;
+  position: relative;
+  z-index: 1;
+}
+
+.section-eyebrow {
+  font-family: 'Quicksand', sans-serif;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.35em;
+  text-transform: uppercase;
+  color: var(--terracotta);
+  margin-bottom: 1.5rem;
+}
+
+.section-title {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(2.2rem, 4.5vw, 3.8rem);
+  font-weight: 300;
+  color: var(--forest-deep);
+  line-height: 1.2;
+}
+
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2.5rem;
+  max-width: 1200px;
+  margin: 0 auto;
+  position: relative;
+  z-index: 1;
+}
+
+.service-card {
+  background: var(--warm-white);
+  border-radius: 20px;
+  overflow: hidden;
+  transition: all 0.5s cubic-bezier(0.22, 1, 0.36, 1);
+  position: relative;
+  box-shadow: 0 4px 20px rgba(42, 35, 28, 0.06);
+}
+
+.service-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 20px 60px rgba(42, 35, 28, 0.12);
+}
+
+.service-card-img {
+  height: 280px;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.service-card-img::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 80px;
+  background: linear-gradient(to top, var(--warm-white), transparent);
+}
+
+.service-card-body {
+  padding: 2rem 2rem 2.5rem;
+}
+
+.service-card-icon {
+  width: 40px;
+  height: 40px;
+  margin-bottom: 1rem;
+  color: var(--terracotta);
+}
+
+.service-card h3 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.6rem;
+  font-weight: 500;
+  color: var(--forest-deep);
+  margin-bottom: 0.8rem;
+}
+
+.service-card p {
+  font-size: 0.92rem;
+  line-height: 1.7;
+  color: var(--charcoal);
+  opacity: 0.75;
+}
+
+.service-card-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-top: 1.5rem;
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--terracotta);
+  text-decoration: none;
+  transition: gap 0.3s;
+}
+
+.service-card-link:hover { gap: 1rem; }
+
+.service-card-link svg { width: 16px; height: 16px; }
+
+/* ═══════════════════════════════════════════
+   PARALLAX IMAGE BREAK
+   ═══════════════════════════════════════════ */
+
+.parallax-break {
+  height: 500px;
+  background-attachment: fixed;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.parallax-break::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: rgba(26, 43, 22, 0.55);
+}
+
+.parallax-break-content {
+  position: relative;
+  z-index: 1;
+  text-align: center;
+  color: var(--warm-white);
+}
+
+.parallax-quote {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(1.8rem, 3.5vw, 3rem);
+  font-weight: 300;
+  font-style: italic;
+  line-height: 1.4;
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+/* ═══════════════════════════════════════════
+   CEREMONIES SECTION
+   ═══════════════════════════════════════════ */
+
+#ceremonies {
+  padding: 5rem 3rem;
+  background: var(--forest-deep);
+  color: var(--warm-white);
+  position: relative;
+  overflow: hidden;
+}
+
+#ceremonies::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: url("data:image/svg+xml,%3Csvg width='100' height='100' viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M50 10 L55 25 L50 20 L45 25 Z' fill='none' stroke='%23C4754B' stroke-width='0.5' opacity='0.08'/%3E%3Cpath d='M10 50 L25 55 L20 50 L25 45 Z' fill='none' stroke='%23C4754B' stroke-width='0.5' opacity='0.08'/%3E%3Cpath d='M50 90 L55 75 L50 80 L45 75 Z' fill='none' stroke='%23C4754B' stroke-width='0.5' opacity='0.08'/%3E%3Cpath d='M90 50 L75 55 L80 50 L75 45 Z' fill='none' stroke='%23C4754B' stroke-width='0.5' opacity='0.08'/%3E%3C/svg%3E");
+  pointer-events: none;
+}
+
+.ceremonies-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  position: relative;
+  z-index: 1;
+}
+
+.ceremonies-header {
+  text-align: center;
+  margin-bottom: 5rem;
+}
+
+.ceremonies-header .section-eyebrow { color: var(--gold-light); }
+.ceremonies-header .section-title { color: var(--warm-white); }
+
+.ceremony-card {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4rem;
+  align-items: center;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 24px;
+  padding: 3rem;
+  backdrop-filter: blur(10px);
+}
+
+.ceremony-card-img {
+  border-radius: 16px;
+  overflow: hidden;
+  height: 400px;
+  position: relative;
+}
+
+.ceremony-card-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s;
+}
+
+.ceremony-card:hover .ceremony-card-img img { transform: scale(1.05); }
+
+.ceremony-date {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  background: rgba(196, 117, 75, 0.2);
+  border: 1px solid rgba(196, 117, 75, 0.3);
+  padding: 0.5rem 1.2rem;
+  border-radius: 100px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--terracotta-light);
+  margin-bottom: 1.5rem;
+}
+
+.ceremony-card-content h3 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 2.2rem;
+  font-weight: 400;
+  margin-bottom: 1.2rem;
+  line-height: 1.3;
+}
+
+.ceremony-card-content p {
+  font-size: 0.95rem;
+  line-height: 1.8;
+  opacity: 0.8;
+  margin-bottom: 2rem;
+}
+
+.ceremony-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.8rem;
+  padding: 0.9rem 2rem;
+  background: var(--terracotta);
+  color: var(--warm-white);
+  text-decoration: none;
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  border-radius: 4px;
+  transition: all 0.3s;
+}
+
+.ceremony-cta:hover {
+  background: var(--terracotta-dark);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(196, 117, 75, 0.3);
+}
+
+/* ═══════════════════════════════════════════
+   ABOUT SECTION
+   ═══════════════════════════════════════════ */
+
+#about {
+  padding: 5rem 3rem;
+  background: var(--cream);
+  position: relative;
+}
+
+.about-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.about-hero {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 5rem;
+  align-items: center;
+  margin-bottom: 6rem;
+}
+
+.about-img-wrapper {
+  position: relative;
+}
+
+.about-img-wrapper::before {
+  content: '';
+  position: absolute;
+  top: -20px;
+  left: -20px;
+  right: 20px;
+  bottom: 20px;
+  border: 2px solid var(--sage-light);
+  border-radius: 20px;
+  opacity: 0.4;
+}
+
+.about-img {
+  width: 100%;
+  height: 550px;
+  object-fit: cover;
+  border-radius: 20px;
+  position: relative;
+  z-index: 1;
+}
+
+.about-content .section-eyebrow { text-align: left; }
+
+.about-content h2 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(2rem, 3.5vw, 3rem);
+  font-weight: 300;
+  color: var(--forest-deep);
+  margin-bottom: 1.5rem;
+  line-height: 1.3;
+}
+
+.about-content p {
+  font-size: 1rem;
+  line-height: 1.9;
+  color: var(--charcoal);
+  opacity: 0.8;
+  margin-bottom: 1.5rem;
+}
+
+/* Mission Cards */
+.mission-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2.5rem;
+}
+
+.mission-card {
+  text-align: center;
+  padding: 3rem 2rem;
+  background: var(--sand-light);
+  border-radius: 20px;
+  position: relative;
+  overflow: hidden;
+  transition: transform 0.4s;
+}
+
+.mission-card:hover { transform: translateY(-5px); }
+
+.mission-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 60px;
+  height: 3px;
+  background: var(--terracotta);
+  border-radius: 0 0 4px 4px;
+}
+
+.mission-card-icon {
+  width: 56px;
+  height: 56px;
+  margin: 0 auto 1.5rem;
+  color: var(--sage-deep);
+}
+
+.mission-card h3 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.5rem;
+  font-weight: 500;
+  color: var(--forest-deep);
+  margin-bottom: 1rem;
+}
+
+.mission-card p {
+  font-size: 0.9rem;
+  line-height: 1.7;
+  color: var(--charcoal);
+  opacity: 0.75;
+}
+
+/* ═══════════════════════════════════════════
+   GALLERY STRIP
+   ═══════════════════════════════════════════ */
+
+.gallery-strip {
+  display: flex;
+  gap: 0;
+  overflow: hidden;
+  height: 350px;
+}
+
+.gallery-strip-item {
+  flex: 1;
+  min-width: 250px;
+  overflow: hidden;
+  position: relative;
+}
+
+.gallery-strip-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s;
+}
+
+.gallery-strip-item:hover img { transform: scale(1.1); }
+
+.gallery-strip-item::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: rgba(26, 43, 22, 0.2);
+  transition: opacity 0.4s;
+}
+
+.gallery-strip-item:hover::after { opacity: 0; }
+
+/* ═══════════════════════════════════════════
+   CONTACT SECTION
+   ═══════════════════════════════════════════ */
+
+#contact {
+  padding: 5rem 3rem;
+  background: var(--sand);
+  position: relative;
+  overflow: hidden;
+}
+
+#contact::before {
+  content: '';
+  position: absolute;
+  bottom: -200px;
+  left: -100px;
+  width: 600px;
+  height: 600px;
+  background: url("data:image/svg+xml,%3Csvg viewBox='0 0 400 400' xmlns='http://www.w3.org/2000/svg'%3E%3Ccircle cx='200' cy='200' r='180' fill='none' stroke='%237A8B6F' stroke-width='0.5' opacity='0.1'/%3E%3Ccircle cx='200' cy='200' r='140' fill='none' stroke='%237A8B6F' stroke-width='0.5' opacity='0.08'/%3E%3Ccircle cx='200' cy='200' r='100' fill='none' stroke='%237A8B6F' stroke-width='0.5' opacity='0.06'/%3E%3C/svg%3E") no-repeat center/contain;
+  pointer-events: none;
+}
+
+.contact-inner {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 5rem;
+  align-items: start;
+  position: relative;
+  z-index: 1;
+}
+
+.contact-info h2 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(2rem, 3.5vw, 3rem);
+  font-weight: 300;
+  color: var(--forest-deep);
+  margin-bottom: 1.5rem;
+  line-height: 1.3;
+}
+
+.contact-info p {
+  font-size: 1rem;
+  line-height: 1.8;
+  color: var(--charcoal);
+  opacity: 0.8;
+  margin-bottom: 2rem;
+}
+
+.contact-details {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+}
+
+.contact-details li {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  font-size: 0.95rem;
+}
+
+.contact-details li svg {
+  width: 20px;
+  height: 20px;
+  color: var(--terracotta);
+  flex-shrink: 0;
+}
+
+.contact-form {
+  background: var(--warm-white);
+  padding: 3rem;
+  border-radius: 20px;
+  box-shadow: 0 8px 40px rgba(42, 35, 28, 0.06);
+}
+
+.form-group {
+  margin-bottom: 1.5rem;
+}
+
+.form-group label {
+  display: block;
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--charcoal);
+  margin-bottom: 0.6rem;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+
+.form-group input,
+.form-group textarea,
+.form-group select {
+  width: 100%;
+  padding: 0.9rem 1.2rem;
+  border: 1.5px solid var(--sand-dark);
+  border-radius: 8px;
+  font-family: 'Quicksand', sans-serif;
+  font-size: 0.95rem;
+  color: var(--charcoal);
+  background: transparent;
+  transition: border-color 0.3s, box-shadow 0.3s;
+  outline: none;
+}
+
+.form-group input:focus,
+.form-group textarea:focus,
+.form-group select:focus {
+  border-color: var(--sage);
+  box-shadow: 0 0 0 3px rgba(122, 139, 111, 0.1);
+}
+
+.form-group textarea {
+  resize: vertical;
+  min-height: 120px;
+}
+
+.form-submit {
+  width: 100%;
+  padding: 1.1rem 2rem;
+  background: var(--forest-deep);
+  color: var(--warm-white);
+  border: none;
+  border-radius: 8px;
+  font-family: 'Quicksand', sans-serif;
+  font-size: 0.82rem;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.form-submit:hover {
+  background: var(--sage-deep);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(44, 62, 40, 0.25);
+}
+
+/* ═══════════════════════════════════════════
+   FOOTER
+   ═══════════════════════════════════════════ */
+
+footer {
+  background: var(--forest-deep);
+  color: var(--warm-white);
+  padding: 5rem 3rem 2rem;
+  position: relative;
+}
+
+footer::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: linear-gradient(90deg, var(--terracotta), var(--gold), var(--sage), var(--terracotta));
+}
+
+.footer-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.footer-top {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  gap: 4rem;
+  padding-bottom: 3rem;
+  border-bottom: 1px solid rgba(255,255,255,0.08);
+  margin-bottom: 2rem;
+}
+
+.footer-brand h3 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.8rem;
+  font-weight: 400;
+  margin-bottom: 1rem;
+}
+
+.footer-brand p {
+  font-size: 0.9rem;
+  line-height: 1.7;
+  opacity: 0.6;
+  max-width: 350px;
+}
+
+.footer-links h4 {
+  font-family: 'Quicksand', sans-serif;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  margin-bottom: 1.5rem;
+  color: var(--terracotta-light);
+}
+
+.footer-links ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+}
+
+.footer-links a {
+  color: var(--warm-white);
+  text-decoration: none;
+  font-size: 0.9rem;
+  opacity: 0.6;
+  transition: opacity 0.3s;
+}
+
+.footer-links a:hover { opacity: 1; }
+
+.footer-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 0.8rem;
+  opacity: 0.4;
+}
+
+.footer-social {
+  display: flex;
+  gap: 1.2rem;
+}
+
+.footer-social a {
+  color: var(--warm-white);
+  opacity: 0.5;
+  transition: all 0.3s;
+}
+
+.footer-social a:hover { opacity: 1; color: var(--terracotta-light); }
+.footer-social svg { width: 20px; height: 20px; }
+
+/* ═══════════════════════════════════════════
+   ANIMATIONS
+   ═══════════════════════════════════════════ */
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.reveal {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: all 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.reveal-delay-1 { transition-delay: 0.1s; }
+.reveal-delay-2 { transition-delay: 0.2s; }
+.reveal-delay-3 { transition-delay: 0.3s; }
+.reveal-delay-4 { transition-delay: 0.4s; }
+
+/* ═══════════════════════════════════════════
+   BOTANICAL DECORATION
+   ═══════════════════════════════════════════ */
+
+.botanical-left, .botanical-right {
+  position: absolute;
+  pointer-events: none;
+  opacity: 0.06;
+  z-index: 0;
+}
+
+.botanical-left {
+  left: -50px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 300px;
+}
+
+.botanical-right {
+  right: -50px;
+  top: 30%;
+  transform: translateY(-30%) scaleX(-1);
+  width: 250px;
+}
+
+/* ═══════════════════════════════════════════
+   CURVED SECTION DIVIDERS
+   ═══════════════════════════════════════════ */
+
+.curve-divider {
+  position: relative;
+  height: 80px;
+  overflow: hidden;
+}
+
+.curve-divider svg {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  height: 80px;
+}
+
+/* ═══════════════════════════════════════════
+   RESPONSIVE
+   ═══════════════════════════════════════════ */
+
+@media (max-width: 1024px) {
+  .about-hero { grid-template-columns: 1fr; gap: 3rem; }
+  .about-img { height: 400px; }
+  .mission-grid { grid-template-columns: 1fr; }
+  .ceremony-card { grid-template-columns: 1fr; gap: 2rem; }
+  .contact-inner { grid-template-columns: 1fr; }
+  .footer-top { grid-template-columns: 1fr; gap: 2rem; }
+}
+
+@media (max-width: 768px) {
+  nav { padding: 1rem 1.5rem; }
+  nav.scrolled { padding: 0.6rem 1.5rem; }
+
+  .nav-links {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(26, 43, 22, 0.97);
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 2rem;
+  }
+
+  .nav-links.open { display: flex; }
+  .nav-links.open a { color: var(--warm-white) !important; font-size: 1.2rem; }
+  .nav-toggle { display: flex; }
+  .nav-social { display: none; }
+
+  #home { min-height: 600px; }
+  .hero-title { font-size: 2.2rem; }
+  .intro-section { padding: 5rem 1.5rem; }
+  #services { padding: 5rem 1.5rem; }
+  #ceremonies { padding: 5rem 1.5rem; }
+  #about { padding: 5rem 1.5rem; }
+  #contact { padding: 5rem 1.5rem; }
+  .services-grid { grid-template-columns: 1fr; }
+  .ceremony-card { padding: 2rem; }
+  .gallery-strip { height: 200px; }
+  .gallery-strip-item { min-width: 150px; }
+  .form-row { grid-template-columns: 1fr; }
+}
+</style>
+</head>
+<body>
+
+<!-- ═══════════════════════════════════════════
+     NAVIGATION
+     ═══════════════════════════════════════════ -->
+<nav id="mainNav">
+  <a href="#home" class="nav-logo">
+    <svg class="nav-logo-icon" viewBox="0 0 48 48" fill="none">
+      <circle cx="24" cy="24" r="22" stroke="currentColor" stroke-width="1" opacity="0.3"/>
+      <!-- Hummingbird / Colibri -->
+      <path d="M18 16 C18 16, 28 12, 32 18 C36 24, 30 28, 26 26 C22 24, 20 20, 18 16Z" fill="currentColor" opacity="0.8"/>
+      <path d="M26 26 C26 26, 22 30, 18 34" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+      <path d="M32 18 C34 17, 36 16, 38 16" stroke="currentColor" stroke-width="1" stroke-linecap="round"/>
+      <!-- Leaf -->
+      <path d="M12 32 C12 32, 16 28, 22 30 C16 34, 12 32, 12 32Z" fill="currentColor" opacity="0.4"/>
+    </svg>
+    <span class="nav-logo-text">Vida Sagrada</span>
+  </a>
+
+  <ul class="nav-links" id="navLinks">
+    <li><a href="#home" onclick="closeNav()">Home</a></li>
+    <li><a href="#services" onclick="closeNav()">Services</a></li>
+    <li><a href="#ceremonies" onclick="closeNav()">Ceremonies</a></li>
+    <li><a href="#about" onclick="closeNav()">About</a></li>
+    <li><a href="#contact" onclick="closeNav()">Contact</a></li>
+  </ul>
+
+  <div class="nav-social">
+    <a href="https://www.instagram.com/vidasagradaevents/" target="_blank" aria-label="Instagram">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1.5" fill="currentColor" stroke="none"/></svg>
+    </a>
+    <a href="#" target="_blank" aria-label="Facebook">
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg>
+    </a>
+  </div>
+
+  <div class="nav-toggle" id="navToggle" onclick="toggleNav()">
+    <span></span>
+    <span></span>
+    <span></span>
+  </div>
+</nav>
+
+<!-- ═══════════════════════════════════════════
+     HERO SECTION
+     ═══════════════════════════════════════════ -->
+<section id="home">
+  <div class="hero-bg"></div>
+  <div class="hero-overlay-pattern"></div>
+
+  <div class="hero-content">
+    <p class="hero-subtitle">Medicinas y Ceremonias Ancestrales</p>
+    <h1 class="hero-title">Ancestral medicines.<br><em>Amazonian teachings.</em><br>Real healing.</h1>
+
+    <div class="hero-flecha">
+      <svg viewBox="0 0 60 60" fill="none">
+        <!-- Flecha / Arrow Staff motif -->
+        <line x1="30" y1="5" x2="30" y2="55" stroke="currentColor" stroke-width="1.5"/>
+        <path d="M30 5 L24 18 L30 14 L36 18 Z" fill="currentColor"/>
+        <line x1="24" y1="30" x2="36" y2="30" stroke="currentColor" stroke-width="1"/>
+        <line x1="24" y1="38" x2="36" y2="38" stroke="currentColor" stroke-width="1"/>
+        <circle cx="30" cy="48" r="3" fill="none" stroke="currentColor" stroke-width="1"/>
+      </svg>
+    </div>
+
+    <a href="#services" class="hero-cta">
+      Discover Our Path
+      <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </a>
+  </div>
+
+  <div class="hero-scroll-indicator">
+    <span>Scroll</span>
+    <div class="scroll-arrow"></div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════
+     INTRO SECTION
+     ═══════════════════════════════════════════ -->
+<section class="intro-section">
+  <div class="intro-inner reveal">
+    <p class="intro-eyebrow">~ Sacred Life ~</p>
+
+    <div class="flecha-divider">
+      <div class="line"></div>
+      <svg viewBox="0 0 40 40" fill="none">
+        <line x1="20" y1="2" x2="20" y2="38" stroke="currentColor" stroke-width="1.2"/>
+        <path d="M20 2 L15 12 L20 9 L25 12 Z" fill="currentColor"/>
+        <line x1="15" y1="22" x2="25" y2="22" stroke="currentColor" stroke-width="0.8"/>
+      </svg>
+      <div class="line"></div>
+    </div>
+
+    <h2 class="intro-heading">Native teachings from <em>Taita Galo Amaru Nanki</em> &mdash; indigenous Shuar offerings and Amazonian ceremonies in the heart of Ecuador.</h2>
+    <p class="intro-text">We invite all cultures, all walks of life, and all hearts to experience the ancestral wisdom of the Amazon. Through sacred plant medicines, traditional healing ceremonies, and deep spiritual connection with nature, we offer a path toward wholeness, clarity, and transformation.</p>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════
+     TRIBAL PATTERN BAND
+     ═══════════════════════════════════════════ -->
+<div class="tribal-band">
+  <div class="tribal-band-inner" id="tribalBand">
+    <!-- Repeated flecha pattern -->
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════════
+     SERVICES SECTION
+     ═══════════════════════════════════════════ -->
+<section id="services">
+  <div class="section-header reveal">
+    <p class="section-eyebrow">Sacred Offerings</p>
+    <h2 class="section-title">Taita Galo Wampiu's Offerings</h2>
+  </div>
+
+  <div class="services-grid">
+    <div class="service-card reveal reveal-delay-1">
+      <div class="service-card-img" style="background-image: url('https://images.unsplash.com/photo-1551269901-5c5e14c25df7?w=600&q=80')"></div>
+      <div class="service-card-body">
+        <svg class="service-card-icon" viewBox="0 0 40 40" fill="none">
+          <rect x="8" y="5" width="10" height="16" rx="2" stroke="currentColor" stroke-width="1.5" transform="rotate(-10 13 13)"/>
+          <rect x="22" y="5" width="10" height="16" rx="2" stroke="currentColor" stroke-width="1.5" transform="rotate(10 27 13)"/>
+          <circle cx="20" cy="32" r="5" stroke="currentColor" stroke-width="1.5"/>
+          <circle cx="20" cy="32" r="2" fill="currentColor"/>
+        </svg>
+        <h3>Card Readings</h3>
+        <p>Taita Galo has been using cards for his clients for over 15 years, channeling ancestral wisdom through divination to provide guidance, clarity, and spiritual insight for your life's journey.</p>
+        <a href="#contact" class="service-card-link">
+          Book a Reading
+          <svg viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+        </a>
+      </div>
+    </div>
+
+    <div class="service-card reveal reveal-delay-2">
+      <div class="service-card-img" style="background-image: url('https://images.unsplash.com/photo-1518531933037-91b2f5f229cc?w=600&q=80')"></div>
+      <div class="service-card-body">
+        <svg class="service-card-icon" viewBox="0 0 40 40" fill="none">
+          <path d="M20 5 C20 5, 8 15, 8 24 C8 30, 13 35, 20 35 C27 35, 32 30, 32 24 C32 15, 20 5, 20 5Z" stroke="currentColor" stroke-width="1.5"/>
+          <path d="M20 15 C20 15, 14 20, 14 24 C14 28, 17 30, 20 30" stroke="currentColor" stroke-width="1" opacity="0.5"/>
+        </svg>
+        <h3>Ayahuasca Ceremonies</h3>
+        <p>One-on-one sacred ayahuasca ceremonies guided by Taita Galo, held in the traditional Shuar way. A deeply personal journey of healing, vision, and spiritual awakening in the Amazonian jungle.</p>
+        <a href="#contact" class="service-card-link">
+          Learn More
+          <svg viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+        </a>
+      </div>
+    </div>
+
+    <div class="service-card reveal reveal-delay-3">
+      <div class="service-card-img" style="background-image: url('https://images.unsplash.com/photo-1474314170901-f351b68f544f?w=600&q=80')"></div>
+      <div class="service-card-body">
+        <svg class="service-card-icon" viewBox="0 0 40 40" fill="none">
+          <circle cx="20" cy="16" r="8" stroke="currentColor" stroke-width="1.5"/>
+          <path d="M14 24 C14 24, 10 30, 12 35 L20 32 L28 35 C30 30, 26 24, 26 24" stroke="currentColor" stroke-width="1.5"/>
+          <circle cx="20" cy="16" r="3" fill="currentColor" opacity="0.3"/>
+        </svg>
+        <h3>Kambo Sessions</h3>
+        <p>Kambo is a powerful Amazonian medicine that aids in purification of the body and spirit. Known for its detoxifying properties, this sacred frog medicine helps cleanse physical and energetic blockages.</p>
+        <a href="#contact" class="service-card-link">
+          Inquire Now
+          <svg viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+        </a>
+      </div>
+    </div>
+
+    <div class="service-card reveal reveal-delay-4">
+      <div class="service-card-img" style="background-image: url('https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=600&q=80')"></div>
+      <div class="service-card-body">
+        <svg class="service-card-icon" viewBox="0 0 40 40" fill="none">
+          <circle cx="20" cy="20" r="14" stroke="currentColor" stroke-width="1.5"/>
+          <path d="M12 20 C12 20, 16 16, 20 16 C24 16, 28 20, 28 20" stroke="currentColor" stroke-width="1.5"/>
+          <path d="M12 20 C12 20, 16 24, 20 24 C24 24, 28 20, 28 20" stroke="currentColor" stroke-width="1.5"/>
+          <circle cx="20" cy="20" r="3" fill="currentColor" opacity="0.4"/>
+        </svg>
+        <h3>Online Consultations</h3>
+        <p>Have questions about ceremonies or seeking spiritual guidance from afar? Taita Galo offers personal consultations online, bringing the wisdom of the Amazon to wherever you are in the world.</p>
+        <a href="#contact" class="service-card-link">
+          Schedule a Call
+          <svg viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════
+     PARALLAX BREAK
+     ═══════════════════════════════════════════ -->
+<div class="parallax-break" style="background-image: url('https://images.unsplash.com/photo-1440581572325-0bea30075d9d?w=1920&q=80')">
+  <div class="parallax-break-content reveal">
+    <div class="flecha-divider" style="margin-bottom: 2rem;">
+      <div class="line" style="background: rgba(255,255,255,0.3);"></div>
+      <svg viewBox="0 0 40 40" fill="none" style="color: var(--gold-light);">
+        <line x1="20" y1="2" x2="20" y2="38" stroke="currentColor" stroke-width="1.2"/>
+        <path d="M20 2 L15 12 L20 9 L25 12 Z" fill="currentColor"/>
+      </svg>
+      <div class="line" style="background: rgba(255,255,255,0.3);"></div>
+    </div>
+    <p class="parallax-quote">&ldquo;The jungle teaches those who come with an open heart and a willing spirit.&rdquo;</p>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════════
+     CEREMONIES SECTION
+     ═══════════════════════════════════════════ -->
+<section id="ceremonies">
+  <div class="ceremonies-inner">
+    <div class="ceremonies-header reveal">
+      <p class="section-eyebrow">Upcoming Gatherings</p>
+      <h2 class="section-title">Real ceremony. Real healing.<br>One family.</h2>
+    </div>
+
+    <div class="ceremony-card reveal">
+      <div class="ceremony-card-img">
+        <img src="https://images.unsplash.com/photo-1500534623283-312aade485b7?w=800&q=80" alt="Amazonian jungle ceremony space">
+      </div>
+      <div class="ceremony-card-content">
+        <span class="ceremony-date">
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><rect x="2" y="3" width="12" height="11" rx="2" stroke="currentColor" stroke-width="1.2"/><line x1="2" y1="7" x2="14" y2="7" stroke="currentColor" stroke-width="1.2"/><line x1="5" y1="1" x2="5" y2="4" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/><line x1="11" y1="1" x2="11" y2="4" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/></svg>
+          July 18 &ndash; 24
+        </span>
+        <h3>B&uacute;squeda De La Sabidur&iacute;a<br><em style="font-weight:300; opacity:0.7;">Wisdom Quest</em></h3>
+        <p>We invite all cultures, all walks of life and all hearts to our Wisdom Quest in our sacred space deep in the Ecuadorian Amazon. Join Taita Galo and the Vida Sagrada family for a transformative week of ceremony, healing, and ancestral teachings.</p>
+        <a href="#contact" class="ceremony-cta">
+          Reserve Your Place
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════
+     ABOUT SECTION
+     ═══════════════════════════════════════════ -->
+<section id="about">
+  <div class="about-inner">
+    <div class="about-hero reveal">
+      <div class="about-img-wrapper">
+        <img class="about-img" src="https://images.unsplash.com/photo-1502082553048-f009c37129b9?w=800&q=80" alt="Amazonian jungle and sacred space">
+      </div>
+      <div class="about-content">
+        <p class="section-eyebrow">Who We Are</p>
+        <h2>Taita Galo<br>Amaru Nanki Wampiu</h2>
+        <p>Taita Galo is a Shuar indigenous healer, spiritual guide, and guardian of ancestral Amazonian wisdom. Born in the deep jungle of Ecuador, he has dedicated his life to preserving and sharing the sacred teachings of his people.</p>
+        <p>Through plant medicine ceremonies, traditional healing practices, and deep connection with the spirits of the forest, Taita Galo guides individuals on their journey toward wholeness, offering the same wisdom that has sustained the Shuar people for thousands of years.</p>
+        <p>His work bridges ancient tradition with the modern world, welcoming all who seek genuine healing with an open heart.</p>
+      </div>
+    </div>
+
+    <div class="flecha-divider reveal">
+      <div class="line"></div>
+      <svg viewBox="0 0 40 40" fill="none">
+        <line x1="20" y1="2" x2="20" y2="38" stroke="currentColor" stroke-width="1.2"/>
+        <path d="M20 2 L15 12 L20 9 L25 12 Z" fill="currentColor"/>
+        <line x1="15" y1="22" x2="25" y2="22" stroke="currentColor" stroke-width="0.8"/>
+        <line x1="15" y1="28" x2="25" y2="28" stroke="currentColor" stroke-width="0.8"/>
+      </svg>
+      <div class="line"></div>
+    </div>
+
+    <div class="section-header reveal" style="margin-bottom: 3rem;">
+      <p class="section-eyebrow">Our Purpose</p>
+      <h2 class="section-title">The Mission</h2>
+    </div>
+
+    <div class="mission-grid">
+      <div class="mission-card reveal reveal-delay-1">
+        <svg class="mission-card-icon" viewBox="0 0 56 56" fill="none">
+          <path d="M28 8 C28 8, 12 18, 12 30 C12 40, 19 48, 28 48 C37 48, 44 40, 44 30 C44 18, 28 8, 28 8Z" stroke="currentColor" stroke-width="1.5"/>
+          <path d="M28 20 L28 36" stroke="currentColor" stroke-width="1"/>
+          <path d="M22 28 L34 28" stroke="currentColor" stroke-width="1"/>
+        </svg>
+        <h3>Ancestral Healing</h3>
+        <p>To preserve and share the sacred healing traditions of the Shuar people, offering authentic plant medicine ceremonies that restore balance to body, mind, and spirit.</p>
+      </div>
+
+      <div class="mission-card reveal reveal-delay-2">
+        <svg class="mission-card-icon" viewBox="0 0 56 56" fill="none">
+          <circle cx="28" cy="20" r="8" stroke="currentColor" stroke-width="1.5"/>
+          <circle cx="16" cy="36" r="6" stroke="currentColor" stroke-width="1.5"/>
+          <circle cx="40" cy="36" r="6" stroke="currentColor" stroke-width="1.5"/>
+          <line x1="22" y1="26" x2="18" y2="31" stroke="currentColor" stroke-width="1"/>
+          <line x1="34" y1="26" x2="38" y2="31" stroke="currentColor" stroke-width="1"/>
+        </svg>
+        <h3>Community & Family</h3>
+        <p>Building a global family united by respect for ancestral wisdom. We welcome all cultures, backgrounds, and walks of life to gather, heal, and grow together.</p>
+      </div>
+
+      <div class="mission-card reveal reveal-delay-3">
+        <svg class="mission-card-icon" viewBox="0 0 56 56" fill="none">
+          <path d="M28 10 C28 10, 20 18, 20 28 C20 34, 24 38, 28 42 C32 38, 36 34, 36 28 C36 18, 28 10, 28 10Z" stroke="currentColor" stroke-width="1.5"/>
+          <path d="M10 28 C10 28, 18 20, 28 20 C34 20, 38 24, 42 28 C38 32, 34 36, 28 36 C18 36, 10 28, 10 28Z" stroke="currentColor" stroke-width="1.5"/>
+        </svg>
+        <h3>Sacred Connection</h3>
+        <p>Reconnecting humanity with the wisdom of the natural world. Through ceremony and teaching, we nurture the sacred bond between people, plants, and the living forest.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════
+     GALLERY STRIP
+     ═══════════════════════════════════════════ -->
+<div class="gallery-strip">
+  <div class="gallery-strip-item">
+    <img src="https://images.unsplash.com/photo-1571771019784-3ff35f4f4277?w=500&q=80" alt="Tropical foliage">
+  </div>
+  <div class="gallery-strip-item">
+    <img src="https://images.unsplash.com/photo-1513836279014-a89f7a76ae86?w=500&q=80" alt="Rainforest canopy">
+  </div>
+  <div class="gallery-strip-item">
+    <img src="https://images.unsplash.com/photo-1518531933037-91b2f5f229cc?w=500&q=80" alt="Jungle path">
+  </div>
+  <div class="gallery-strip-item">
+    <img src="https://images.unsplash.com/photo-1440581572325-0bea30075d9d?w=500&q=80" alt="Misty forest">
+  </div>
+  <div class="gallery-strip-item">
+    <img src="https://images.unsplash.com/photo-1536147116438-62679a5e01f2?w=500&q=80" alt="Tropical plants">
+  </div>
+  <div class="gallery-strip-item">
+    <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=500&q=80" alt="River scene">
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════════
+     CONTACT SECTION
+     ═══════════════════════════════════════════ -->
+<section id="contact">
+  <div class="contact-inner">
+    <div class="contact-info reveal">
+      <p class="section-eyebrow" style="text-align:left;">Get in Touch</p>
+      <h2>Contact us for any inquiries, individual care, ceremony and traditional healing modalities.</h2>
+      <p>Whether you're called to join a ceremony, seek personal healing, or simply want to learn more about our offerings, we welcome your message with open hearts.</p>
+
+      <ul class="contact-details">
+        <li>
+          <svg viewBox="0 0 20 20" fill="none"><path d="M3 5 L10 11 L17 5" stroke="currentColor" stroke-width="1.3"/><rect x="2" y="4" width="16" height="12" rx="2" stroke="currentColor" stroke-width="1.3"/></svg>
+          vidasagradaevents@gmail.com
+        </li>
+        <li>
+          <svg viewBox="0 0 20 20" fill="none"><circle cx="10" cy="8" r="3" stroke="currentColor" stroke-width="1.3"/><path d="M10 18 C10 18, 3 12, 3 8 C3 4, 6 1, 10 1 C14 1, 17 4, 17 8 C17 12, 10 18, 10 18Z" stroke="currentColor" stroke-width="1.3"/></svg>
+          Amazonian Ecuador
+        </li>
+        <li>
+          <svg viewBox="0 0 20 20" fill="none"><rect x="2" y="2" width="16" height="16" rx="4" stroke="currentColor" stroke-width="1.3"/><circle cx="10" cy="10" r="4" stroke="currentColor" stroke-width="1.3"/><circle cx="14.5" cy="5.5" r="1" fill="currentColor"/></svg>
+          @vidasagradaevents
+        </li>
+        <li>
+          <svg viewBox="0 0 20 20" fill="none"><circle cx="10" cy="10" r="8" stroke="currentColor" stroke-width="1.3"/><path d="M10 6 L10 10 L13 12" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/></svg>
+          www.vidasagradaevents.com
+        </li>
+      </ul>
+    </div>
+
+    <form class="contact-form reveal">
+      <div class="form-row">
+        <div class="form-group">
+          <label for="firstName">First Name *</label>
+          <input type="text" id="firstName" name="firstName" required>
+        </div>
+        <div class="form-group">
+          <label for="lastName">Last Name *</label>
+          <input type="text" id="lastName" name="lastName" required>
+        </div>
+      </div>
+      <div class="form-group">
+        <label for="email">Email Address *</label>
+        <input type="email" id="email" name="email" required>
+      </div>
+      <div class="form-group">
+        <label for="interest">Area of Interest</label>
+        <select id="interest" name="interest">
+          <option value="">Select an offering...</option>
+          <option value="ayahuasca">Ayahuasca Ceremony</option>
+          <option value="kambo">Kambo Session</option>
+          <option value="cards">Card Reading</option>
+          <option value="consultation">Online Consultation</option>
+          <option value="wisdom-quest">Wisdom Quest Retreat</option>
+          <option value="other">Other Inquiry</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label for="message">Your Message</label>
+        <textarea id="message" name="message" placeholder="Share what brings you to Vida Sagrada..."></textarea>
+      </div>
+      <button type="submit" class="form-submit">Send Message</button>
+    </form>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════
+     FOOTER
+     ═══════════════════════════════════════════ -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <h3>Vida Sagrada Events</h3>
+        <p>Medicinas y Ceremonias Ancestrales. Native teachings from Taita Galo Amaru Nanki. Indigenous Shuar offerings and Amazonian ceremonies in Ecuador.</p>
+      </div>
+      <div class="footer-links">
+        <h4>Navigate</h4>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#ceremonies">Ceremonies</a></li>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h4>Offerings</h4>
+        <ul>
+          <li><a href="#services">Card Readings</a></li>
+          <li><a href="#services">Ayahuasca Ceremonies</a></li>
+          <li><a href="#services">Kambo Sessions</a></li>
+          <li><a href="#services">Online Consultations</a></li>
+          <li><a href="#ceremonies">Wisdom Quest</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2025 Vida Sagrada Events. All rights reserved.</span>
+      <div class="footer-social">
+        <a href="https://www.instagram.com/vidasagradaevents/" target="_blank" aria-label="Instagram">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1.5" fill="currentColor" stroke="none"/></svg>
+        </a>
+        <a href="#" target="_blank" aria-label="Facebook">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg>
+        </a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- ═══════════════════════════════════════════
+     JAVASCRIPT
+     ═══════════════════════════════════════════ -->
+<script>
+// Navigation scroll effect
+const nav = document.getElementById('mainNav');
+window.addEventListener('scroll', () => {
+  nav.classList.toggle('scrolled', window.scrollY > 80);
+});
+
+// Mobile nav toggle
+function toggleNav() {
+  document.getElementById('navLinks').classList.toggle('open');
+}
+function closeNav() {
+  document.getElementById('navLinks').classList.remove('open');
+}
+
+// Scroll reveal using scroll listener (more reliable than IntersectionObserver)
+const revealElements = document.querySelectorAll('.reveal');
+
+function checkReveal() {
+  const windowHeight = window.innerHeight;
+  const scrollY = window.scrollY;
+  revealElements.forEach(el => {
+    if (el.classList.contains('visible')) return;
+    const rect = el.getBoundingClientRect();
+    // Reveal if element is in viewport OR already scrolled past
+    if (rect.top < windowHeight + 50 || rect.bottom < 0) {
+      el.classList.add('visible');
+    }
+  });
+}
+
+// Use requestAnimationFrame for smooth reveal during fast scrolling
+let scrollTicking = false;
+window.addEventListener('scroll', () => {
+  if (!scrollTicking) {
+    requestAnimationFrame(() => {
+      checkReveal();
+      scrollTicking = false;
+    });
+    scrollTicking = true;
+  }
+}, { passive: true });
+window.addEventListener('resize', checkReveal);
+// Run on load and after delays
+checkReveal();
+setTimeout(checkReveal, 200);
+setTimeout(checkReveal, 600);
+setTimeout(checkReveal, 1200);
+
+// Tribal band pattern generation
+const tribalBand = document.getElementById('tribalBand');
+const flechaSVG = `<svg viewBox="0 0 60 40" fill="none">
+  <line x1="30" y1="5" x2="30" y2="35" stroke="currentColor" stroke-width="1"/>
+  <path d="M30 5 L26 14 L30 11 L34 14 Z" fill="currentColor"/>
+  <line x1="26" y1="20" x2="34" y2="20" stroke="currentColor" stroke-width="0.8"/>
+  <line x1="26" y1="26" x2="34" y2="26" stroke="currentColor" stroke-width="0.8"/>
+</svg>`;
+const diamondSVG = `<svg viewBox="0 0 60 40" fill="none">
+  <path d="M30 8 L42 20 L30 32 L18 20 Z" stroke="currentColor" stroke-width="1"/>
+  <path d="M30 14 L36 20 L30 26 L24 20 Z" stroke="currentColor" stroke-width="0.8" opacity="0.6"/>
+</svg>`;
+const zigzagSVG = `<svg viewBox="0 0 60 40" fill="none">
+  <polyline points="5,20 15,10 25,20 35,10 45,20 55,10" stroke="currentColor" stroke-width="1" fill="none"/>
+  <polyline points="5,30 15,20 25,30 35,20 45,30 55,20" stroke="currentColor" stroke-width="1" fill="none" opacity="0.5"/>
+</svg>`;
+
+let bandHTML = '';
+for (let i = 0; i < 40; i++) {
+  const patterns = [flechaSVG, diamondSVG, zigzagSVG];
+  bandHTML += patterns[i % 3];
+}
+tribalBand.innerHTML = bandHTML;
+
+// Smooth scroll for anchor links
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+  anchor.addEventListener('click', function(e) {
+    e.preventDefault();
+    const target = document.querySelector(this.getAttribute('href'));
+    if (target) {
+      target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+  });
+});
+
+// Active nav link highlight on scroll
+const sections = document.querySelectorAll('section[id]');
+window.addEventListener('scroll', () => {
+  let current = '';
+  sections.forEach(section => {
+    const top = section.offsetTop - 200;
+    if (window.scrollY >= top) {
+      current = section.getAttribute('id');
+    }
+  });
+  document.querySelectorAll('.nav-links a').forEach(link => {
+    link.style.opacity = link.getAttribute('href') === '#' + current ? '1' : '';
+  });
+});
+
+// Form submission
+document.querySelector('.contact-form').addEventListener('submit', (e) => {
+  e.preventDefault();
+  const btn = e.target.querySelector('.form-submit');
+  btn.textContent = 'Message Sent ✓';
+  btn.style.background = 'var(--sage-deep)';
+  setTimeout(() => {
+    btn.textContent = 'Send Message';
+    btn.style.background = '';
+    e.target.reset();
+  }, 3000);
+});
+</script>
+
+</body>
+</html>
